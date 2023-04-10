@@ -26,6 +26,21 @@
 
 #include <blkid/list.h>
 
+/**
+* Unisoc: add for extraneous closing brace ('}')
+* method:modify directly
+* AOSP Code @{
+* #ifdef __cplusplus
+* }
+* #endif
+* @}
+* Unisoc Code @{
+*/
+#ifdef __cplusplus
+extern "C" {
+#endif
+/* @}*/
+
 #ifdef __GNUC__
 #define __BLKID_ATTR(x) __attribute__(x)
 #else
